@@ -5,9 +5,11 @@ export const experienceData = {
     role: "Freelance UI/UX Designer",
     duration: "Jan 2026 – Present | Remote",
     points: [
-      "Developed responsive web applications using React and Node.js.",
-      "Collaborated with clients to understand requirements and deliver solutions.",
-      "Managed projects from conception to deployment, ensuring timely delivery."
+      "Designed intuitive and user-friendly website and mobile app interfaces using Figma.",
+      "Conducted UX research, competitor analysis, and user flow planning to understand user needs and improve experiences.",
+      "Created wireframes, interactive prototypes, and high-fidelity UI designs based on project requirements.",
+      "Applied UI/UX principles, typography, color theory, and responsive design practices to create consistent digital experiences.",
+      "Collaborated with clients to understand their requirements, gather feedback, and refine design solutions."
     ]
   },
   royalIT: {

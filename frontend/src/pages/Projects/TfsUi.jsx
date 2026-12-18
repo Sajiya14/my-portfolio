@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import Thumbnail from "../../assets/Thumbnail/TFS Thumbnail.png";
+import Thumbnail from "../../assets/Thumbnail/TFS Cover Image.png";
 import DesignProcess from "../../assets/diagrams/TFS/Design Process.png";
 import CompetitorAnalysis from "../../assets/diagrams/TFS/Competitor Analysis.png";
 import FlowChart from "../../assets/diagrams/TFS/UNI-T Fashion Flow Chart.png";

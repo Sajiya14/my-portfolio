@@ -89,8 +89,8 @@ export default function AboutLayout() {
         <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-10">
 
           <aside className="hidden md:block mt-10">
-            <div className='mt-0 mb-16 text-4xl'>
-              Why Hire Me ?
+            <div className='mt-0 mb-8 text-xl'>
+              Open To New Projects
             </div>
 
             <nav className=" items-center text-center w-60">

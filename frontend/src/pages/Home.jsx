@@ -5,9 +5,8 @@ import { MoveRight } from "lucide-react";
 
 import {
   FaLinkedinIn,
-  FaGithub,
 } from "react-icons/fa6";
-import { IoMdMail } from "react-icons/io";
+import { FaBehance } from "react-icons/fa";
 
 export default function Home() {
   const socialMediaIcons = [
@@ -16,12 +15,8 @@ export default function Home() {
       link: "https://www.linkedin.com/in/sajith-perera-a5b038231/",
     },
     {
-      icon: <IoMdMail size={18} />,
-      link: "#",
-    },
-    {
-      icon: <FaGithub size={18} />,
-      link: "https://github.com/Sajiya14",
+      icon: <FaBehance size={18} />,
+      link: "https://www.behance.net/sajithperera3",
     },
   ];
 
@@ -52,22 +47,17 @@ export default function Home() {
             </div>
 
             <div className="text-center md:text-left order-2 md:order-1">
-              <p className="text-sm sm:text-base uppercase tracking-[0.3em] text-blue-500 mb-3">
-                Hello, I'm
+              <p className="text-sm sm:text-base uppercase tracking-[0.3em] text-blue-500 mb-6">
+                Hello, I'm <span className="text-white">Sajith Perera</span>
               </p>
 
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4">
-                Sajith <span className="text-blue-500">Perera</span>
+              <h1 className="text-xl sm:text-xl md:text-6xl lg:text-5xl font-bold leading-tight mb-4">
+                A <span className="text-blue-500">UI/UX Designer</span>  who turns ideas into intuitive digital experiences. 
               </h1>
 
-              <h2 className="text-lg sm:text-xl md:text-2xl text-white mb-6">
-                UI/UX Designer
-              </h2>
-
-              <p className="text-gray-300 text-sm sm:text-base leading-7 max-w-lg mx-auto md:mx-0 mb-8">
-                I design and build modern, responsive, and user-friendly web
-                interfaces using React, Tailwind CSS, and modern web
-                technologies.
+              <p className="text-gray-300 text-sm sm:text-base leading-7 max-w-lg mx-auto md:mx-0 mb-3">
+                I enjoy understanding user needs, solving problems, and creating clean, functional, 
+                and meaningful designs. Always curious, always learning, and always exploring new possibilities in design.
               </p>
 
               <div className="flex flex-col items-center md:items-start gap-6">
@@ -75,7 +65,7 @@ export default function Home() {
                   <button className="pr-2 py-3 transition group relative inline-flex items-center gap-3 font-medium overflow-hidden cursor-pointer"> 
                     <div> 
                       <span className="relative text-white"> 
-                        View Projects 
+                        Explore My Work 
                           <span className="absolute left-0 -bottom-2 h-0.5 w-full origin-center scale-x-0 transition-transform duration-300 group-hover:scale-x-100 bg-white/70" /> 
                       </span> 
                     </div> 

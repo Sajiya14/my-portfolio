@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-import RitThumbnail from "../../assets/Thumbnail/Royal IT.png" 
+import RitThumbnail from "../../assets/Thumbnail/RIT Cover Image.png" 
 import DesignProcessDiagram from "../../assets/diagrams/RIT/Design Process.png"; 
 import CompetitorAnalysis from "../../assets/diagrams/RIT/RIT Competitive Analysis.png"; 
 import ProjectGoal from "../../assets/diagrams/RIT/RIT Project Goal.jpg"; 

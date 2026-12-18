@@ -12,7 +12,7 @@ export default function Navbar() {
   const links = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About" },
-    { to: "/projects", label: "Projects" },
+    { to: "/projects", label: "Work" },
     { to: "/contact", label: "Contact" },
   ];
 
