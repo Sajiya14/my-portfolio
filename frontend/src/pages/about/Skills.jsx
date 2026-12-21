@@ -88,11 +88,11 @@ export default function Skills() {
         </span>
 
         <h1 className="
-          text-3xl sm:text-4xl
+          text-2xl
           font-bold text-white
-          mt-4 mb-4
+          mt-0 mb-4
         ">
-          What I bring to the table.
+          What I bring to the table
         </h1>
 
         <p className="

@@ -18,9 +18,15 @@ export default function Education() {
   return (
     <section className="animate-fade">
 
-      <h2 className="text-2xl sm:text-3xl font-semibold mb-8">
-        Education
-      </h2>
+      <span className="
+          text-xs font-semibold tracking-[0.2em]
+          text-blue-400 uppercase
+        ">
+          Education
+        </span>
+      <h1 className="text-2xl font-semibold mt-0 mb-4">
+        Things I've Learned
+      </h1>
 
       {/* Academic / Online Tabs */}
 

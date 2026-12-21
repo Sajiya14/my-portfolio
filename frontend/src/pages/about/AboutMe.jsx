@@ -83,7 +83,7 @@ export default function AboutMe() {
         ">
           About me
         </span>
-        <h2 className="text-2xl font-bold mt-4 mb-4">
+        <h2 className="text-2xl font-bold mt-0 mb-4">
           A Little About Me
         </h2>
 
