@@ -1,6 +1,6 @@
 import TfsThumbnail from "../../assets/Thumbnail/TFS Cover Image.png";
 import RitThumbnail from "../../assets/Thumbnail/RIT Cover Image.png";
-import EoDThumbnail from "../../assets/Thumbnail/EoD Thumbnail.png";
+import EoDThumbnail from "../../assets/Thumbnail/DOE Cover Image.png";
 import CarolinaThumbnail from "../../assets/Thumbnail/Carolina Cover.png";
 
 const projectData = [
@@ -16,13 +16,13 @@ const projectData = [
   },
   {
     id: 2,
-    title: "Department of Examinations - Sri Lanka Website Redesign Concept",
+    title: "Sri Lanka Examination Department Website Redesign Concept",
     category: "UX/UI",
     thumbnailImg: EoDThumbnail,
-    projectType: ["Landing Page","Redesign Concept", "Government Website"],
+    projectType: ["Landing Page","Redesign Concept", "Institute Website"],
     description: "A landing page redesign concept for the Department of Examinations Sri Lanka, focused on improving service discoverability, information hierarchy, and user experience through a modern and accessible UI design.",
     tags: ["Figma", "UI Design", "Website Design"],
-    link: "/EoDUI"
+    link: "https://www.behance.net/gallery/260246511/Sri-Lanka-Examination-Department-Website-Redesign"
   },
   {
     id: 3,
